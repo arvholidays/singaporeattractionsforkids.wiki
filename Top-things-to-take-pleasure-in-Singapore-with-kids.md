@@ -1,4 +1,4 @@
-Top things to take pleasure in Singapore with kids Visiting Singapore with your children often serves your entertainment, cooking enjoyment, free time and tourism. Tour itineraries always reflect the best choice for the adults. In other way, the fondness has always been to the adults of the family. In this, kid’s choices take a little back seat. 
+Top things to take pleasure in  with kids Visiting [Singapore](https://www.stb.gov.sg/) with your children often serves your entertainment, cooking enjoyment, free time and tourism. Tour itineraries always reflect the best choice for the adults. In other way, the fondness has always been to the adults of the family. In this, kid’s choices take a little back seat. 
 
 With this blog we bring some amazing options for your kids which the vibrant country has to offer. Not only for the kids, even can you also explore these options.
 Have a look at our list -
