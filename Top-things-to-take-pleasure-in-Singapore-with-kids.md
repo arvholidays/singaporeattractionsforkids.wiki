@@ -1,10 +1,10 @@
 Top things to take pleasure in Singapore with kids Visiting Singapore with your children often serves your entertainment, cooking enjoyment, free time and tourism. Tour itineraries always reflect the best choice for the adults. In other way, the fondness has always been to the adults of the family. In this, kid’s choices take a little back seat. 
 
-With this blog we bring some amazing options for your kids which the vibrant country has to offer. Not only for the kids, even can you also explore these options.!
+With this blog we bring some amazing options for your kids which the vibrant country has to offer. Not only for the kids, even can you also explore these options.
 Have a look at our list -
 
 # Travel a Dairy Farm
-[](https://lh3.googleusercontent.com/-Wg-j05OhyHU/V9jlkzmaS2I/AAAAAAAABzU/3ZpMlLJsnE00gc5pAHHkh4w1ceGbT81OACLcB/w530-h398-p-rw/dairy-farm-nature-park.jpg)
+![](https://lh3.googleusercontent.com/-Wg-j05OhyHU/V9jlkzmaS2I/AAAAAAAABzU/3ZpMlLJsnE00gc5pAHHkh4w1ceGbT81OACLcB/w530-h398-p-rw/dairy-farm-nature-park.jpg)
 
 Start the day of your kid with a glass of fresh milk rather than having breakfast at the home. We advice you a goat farm in Singapore that sells fresh milk. Open for individuals and families, Hay dairies provide you a chance to see the procedure of milk, and later purchase it. The dairy is popular for its alpine goats. Your kids will love it.
 Get a gentle dose of love at Neko no Niwa  
