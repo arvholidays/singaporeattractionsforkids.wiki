@@ -15,7 +15,7 @@ After the goats, come at Lim Chu Kang Lane for your kids where you can witness t
 
 ![](https://lh3.googleusercontent.com/-Xkx8FLamf0g/V9jo3vxDyaI/AAAAAAAABzw/lTP2-iTTbjQjcko2pkwHWBs-s6QSoIlOQCLcB/w530-h298-p-rw/Pulau-Ubin.jpg)
 
-Go a little back of Singapore and start a journey back in the nation’s bygone era. Before you move to this tour, make it clear that this is not going to be showy at all. Located in the north part of Singapore, Pulau Ubin is a heaven of beautiful flora and fauna. Discover its charms, first and foremost the very good-looking Ubin-Khatib that boasts migratory and local birds in huge numbers. Visit - [http://www.arvholidays.in/singapore-tour-packages.html](Singapore tour packages from India)
+Go a little back of Singapore and start a journey back in the nation’s bygone era. Before you move to this tour, make it clear that this is not going to be showy at all. Located in the north part of Singapore, Pulau Ubin is a heaven of beautiful flora and fauna. Discover its charms, first and foremost the very good-looking Ubin-Khatib that boasts migratory and local birds in huge numbers. Visit -[Singapore Tour Packages from India](http://www.arvholidays.in/singapore-tour-packages.html)
 
 # Find out Singaporean life via the eyes of Art
 
